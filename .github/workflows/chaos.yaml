@@ -2,10 +2,11 @@ name: Chaos Dataset
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 12 * * *'
-    - cron: '30 15 * * *' 
-    - cron: '30 19 * * *'
-    - cron: '30 22 * * *'  
+    - cron: "17 10 * * *"
+    - cron: "17 14 * * *"
+    - cron: "17 18 * * *"
+    - cron: "17 23 * * *"
+    - cron: "17 03 * * *"
 
 jobs:
   Chaos-run:
