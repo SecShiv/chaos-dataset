@@ -1,0 +1,18 @@
+name: Ping Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Print runner info
+        run: |
+          echo "Runner is working"
+          date -u
+          uname -a
