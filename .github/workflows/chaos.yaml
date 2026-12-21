@@ -1,47 +1,39 @@
 name: Chaos Dataset
+
 on:
   workflow_dispatch:
   schedule:
+    - cron: "17 3 * * *"
     - cron: "17 10 * * *"
     - cron: "17 14 * * *"
     - cron: "17 18 * * *"
     - cron: "17 23 * * *"
-    - cron: "17 03 * * *"
+
+permissions:
+  contents: write
 
 jobs:
   Chaos-run:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
-    - uses: actions/checkout@v3
-      with:
-        fetch-depth: 0
+      - name: Run chaos
+        working-directory: data
+        run: |
+          chmod +x chaos.sh
+          ./chaos.sh
 
-    - name: Run chaos
-      run: |
-        chmod +x data/chaos.sh
-        cd data
-        ./chaos.sh
-        cd ..
-
-    - name: Commit changes
-      run: |
-        git config --global user.name "github-actions[bot]"
-        git config --global user.email "github-actions[bot]@users.noreply.github.com"
-        git add .
-        git commit -m "Update Chaos dataset" || echo "No changes to commit"
-
-    - name: Push changes
-      uses: ad-m/github-push-action@v0.6.0
-      with:
-        github_token: ${{ secrets.GITHUB_TOKEN }}
-        branch: main
-
-
-
-
-
-
-
-
-
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update Chaos dataset"
+            git push origin HEAD:main
+          fi
