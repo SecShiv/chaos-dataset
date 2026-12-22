@@ -6,6 +6,7 @@ epsilon.crowdstrike.com
 assets.crowdstrike.com
 iap.us-2.crowdstrike.com
 ffcng.us-3.crowdstrike.com
+www.auth.fsa.falcon.eu-1.crowdstrike.com
 us-1.ideas.crowdstrike.com
 falcon.us-2.crowdstrike.com
 assets.fsa.falcon.crowdstrike.com
@@ -114,6 +115,7 @@ www.ffcps.us-2.crowdstrike.com
 oem-2-2.logscale.us-2.crowdstrike.com
 oem-2-preprod.logscale.eu-1.crowdstrike.com
 jit-ui.us-3.crowdstrike.com
+www.sanctum.crowdstrike.com
 wildcard.logscale.us-2.crowdstrike.com
 api-enforcement-idp.laggar.gcw.crowdstrike.com
 pf.crowdstrike.com
@@ -122,6 +124,7 @@ crowdcard.crowdstrike.com
 www.marketplace.crowdstrike.com
 imap.crowdstrike.com
 tumbleweed.crowdstrike.com
+www.ios-enrollment.falcon.crowdstrike.com
 mobilelasso.crowdstrike.com
 ingest.oem-2-1.logscale.us-2.crowdstrike.com
 xdr-ingest.us-2.crowdstrike.com
@@ -162,6 +165,7 @@ data.us-1.guide.crowdstrike.com
 ghost.crowdstrike.com
 omega.crowdstrike.com
 www.container-upload.eu-1.crowdstrike.com
+www.ffcng.eu-1.crowdstrike.com
 integrations.crowdstrike.com
 flc-api.laggar.gcw.crowdstrike.com
 pylon-test.crowdstrike.com
@@ -172,6 +176,7 @@ oem-2-3.logscale.eu-1.crowdstrike.com
 connect.crowdstrike.com
 fsebapi.laggar.gcw.crowdstrike.com
 example03.crowdstrike.com
+www.ffcng.us-3.crowdstrike.com
 relay.ingestion.aspm.eu-1.crowdstrike.com
 csix.crowdstrike.com
 www.example.crowdstrike.com
@@ -194,6 +199,7 @@ venom.crowdstrike.com
 wiptest.crowdstrike.com
 falconapi.us-2.crowdstrike.com
 ffcng.us-4.crowdstrike.com
+www.flc-api.eu-1.crowdstrike.com
 csirt-eagle-hec.gcw.crowdstrike.com
 api.laggar.gcw.crowdstrike.com
 example01.crowdstrike.com
@@ -274,6 +280,7 @@ yaktest.crowdstrike.com
 test.example.crowdstrike.com
 ffcng.laggar.gcw.crowdstrike.com
 brand.crowdstrike.com
+www.external-analytics.us-3.crowdstrike.com
 example02.crowdstrike.com
 example41.crowdstrike.com
 intel-qa.crowdstrike.com
@@ -307,11 +314,13 @@ az.laggar.gcw.crowdstrike.com
 wp.falcon.crowdstrike.com
 www.omega.crowdstrike.com
 foundry.crowdstrike.com
+www.keycloak.sa.crowdstrike.com
 saas-security.falcon.crowdstrike.com
 dragos.crowdstrike.com
 lambda.crowdstrike.com
 ui01-b.crowdstrike.com
 missionlaunch.crowdstrike.com
+www.reactor.fsa.falcon.us-2.crowdstrike.com
 ingest.oem-1-preprod.logscale.us-1.crowdstrike.com
 saas-security-api.falcon.us-2.crowdstrike.com
 sko.crowdstrike.com
@@ -328,6 +337,7 @@ example.test1.crowdstrike.com
 support.crowdstrike.com
 firehose.eu-1.crowdstrike.com
 www.securemail.crowdstrike.com
+www.saas-security.falcon.us-2.crowdstrike.com
 nu.crowdstrike.com
 az.us-1.crowdstrike.com
 content.guide.crowdstrike.com
@@ -441,6 +451,7 @@ mcpgateway.eu-1.crowdstrike.com
 api.us-3.crowdstrike.com
 www.ideas.crowdstrike.com
 ingest.laggar.gcw.crowdstrike.com
+example5.crowdstrike.com
 commerce-uat.crowdstrike.com
 api-mtls.us-3.crowdstrike.com
 omnicron.crowdstrike.com
@@ -476,6 +487,7 @@ api.us-gov-2.crowdstrike.com
 assets.falcon.laggar.gcw.crowdstrike.com
 firehose.laggar.falconus.crowdstrike.com
 spirit.crowdstrike.com
+www.m365.saas-security.falcon.crowdstrike.com
 gate-ctrl-06.gcw.crowdstrike.com
 ingest.oem-2-3.logscale.us-2.crowdstrike.com
 www.example.test.crowdstrike.com
@@ -523,6 +535,7 @@ reactor.fsa.falcon.eu-1.crowdstrike.com
 vid.crowdstrike.com
 auth.fsa.falcon.crowdstrike.com
 logscale.eu-1.crowdstrike.com
+www.jit-ui.falcon.crowdstrike.com
 demo.accelerate.partner.crowdstrike.com
 container-upload.eu-1.crowdstrike.com
 wildcard.oem-telemetry.logscale.us-2.crowdstrike.com
@@ -555,11 +568,13 @@ conference.osmium.crowdstrike.com
 master.falcon.crowdstrike.com
 blog.crowdstrike.com
 quahog.crowdstrike.com
+www.mfa-ui.crowdstrike.com
 ir.crowdstrike.com
 us2.ideas.crowdstrike.com
 danihelexample.crowdstrike.com
 pki-auth.crowdstrike.com
 saml.partnersso.red.dodo.crowdstrike.com
+www.pre-authorize.oidc.crowdstrike.com
 uat-nero.crowdstrike.com
 employeedev.crowdstrike.com
 securemail.crowdstrike.com
@@ -581,7 +596,9 @@ www.example1414.crowdstrike.com
 sunny.crowdstrike.com
 kappa-dev.crowdstrike.com
 wildcard.ingest.oem-2-preprod.logscale.us-2.crowdstrike.com
+www.firehose.sa-1.crowdstrike.com
 example4.crowdstrike.com
+www.flc-api.sa-1.crowdstrike.com
 api.us-2.crowdstrike.com
 example121.dev.crowdstrike.com
 www.container-upload.us-2.crowdstrike.com
@@ -599,6 +616,7 @@ ecomm-airflow.us-1.crowdstrike.com
 wildcard.ingest.oem-telemetry.logscale.us-1.crowdstrike.com
 cs-staging-www.crowdstrike.com
 cs-staging-services.crowdstrike.com
+www.flc-api.crowdstrike.com
 data.guide.crowdstrike.com
 wildcard.oem-telemetry.logscale.us-1.crowdstrike.com
 api.crowdstrike.com

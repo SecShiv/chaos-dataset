@@ -12,6 +12,7 @@ azcu-prd10-monitoring.varonis.io
 azaue-mng-devops-aks01.varonis.io
 engineering-grafana-v13.corp.varonis.io
 azcu-prd06-vm.varonis.io
+azuan-mng.metrics.varonis.io
 azweu-prd.metrics.varonis.io
 azinc-prd01-monitoring.varonis.io
 azcu-mng-vm.varonis.io
@@ -23,9 +24,12 @@ azeu2-psg-vm.varonis.io
 liveupdate.varonis.io
 azinc-prd01.metrics.varonis.io
 azuan-prd01-vm.varonis.io
+azeu2-mng-fdr.metrics.varonis.io
 app.pentest.varonis.io
+azaue-mng.metrics.varonis.io
 azcac-mng-monitoring.varonis.io
 azeu2-prd-vm.varonis.io
+azeu-mng.metrics.varonis.io
 psg.deployment.api.varonis.io
 aue.messaging.api.varonis.io
 test-cert-manager.varonis.io
@@ -55,6 +59,7 @@ azweu-mng-devops-aks01.varonis.io
 azcu-prd06-monitoring.varonis.io
 azitn-prdgpu-aks01.varonis.io
 azaue-mng-monitoring.varonis.io
+azcac-mng.metrics.varonis.io
 azcu-prd11-monitoring.varonis.io
 azeu2-prd-apps-aks01.varonis.io
 azeu-mng-vm.varonis.io
@@ -74,6 +79,7 @@ vrns-prdgpu-westus.varonis.io
 content-new.varonis.io
 analytics-proxy.pentest.varonis.io
 uae-dc01.deployment.api.varonis.io
+azweu-mng.metrics.varonis.io
 azeu-prd-vm.varonis.io
 vrns-azglb-prdgpu-eu-tm.varonis.io
 azeu-prd.metrics.varonis.io
@@ -99,6 +105,7 @@ azszn-prd01-vm.varonis.io
 azaue-mng-vm.varonis.io
 azuan-mng-monitoring.varonis.io
 azweu-prd-monitoring.varonis.io
+azcu-mng.metrics.varonis.io
 fdr01.messaging.api.varonis.io
 azcu-prd08-vm.varonis.io
 ca.app.varonis.io
@@ -138,6 +145,7 @@ inc-dc01.deployment.api.varonis.io
 azwu3-prd04-vm.varonis.io
 azitn-prdgpu-monitoring.varonis.io
 blobs.app.varonis.io
+azuks-mng.metrics.varonis.io
 azwu3-prd05-monitoring.varonis.io
 azszn-mng-vm.varonis.io
 azinc-mng-devops-aks01.varonis.io
@@ -145,13 +153,14 @@ us-dc08.messaging.api.varonis.io
 azeu-prd-monitoring.varonis.io
 eu2psg.messaging.api.varonis.io
 azitn-prdgpu-vm.varonis.io
+azszn-mng.metrics.varonis.io
 azfrc-prd04-apps-aks01.varonis.io
 eu.app.varonis.io
 cityofdallas.varonis.io
 azinc-prd01-vm.varonis.io
 azfrc-prd03-apps-aks01.varonis.io
-azinc-mng-vm.varonis.io
 azwu3-prd05.metrics.varonis.io
+azinc-mng-vm.varonis.io
 azwu3-mng-monitoring.varonis.io
 api-v2.pentest.varonis.io
 cac.deployment.api.varonis.io
@@ -174,6 +183,7 @@ azwu3-prdgpu-vm.varonis.io
 azuan-prd01-monitoring.varonis.io
 azeu2-psg.metrics.varonis.io
 azcu-mng-monitoring.varonis.io
+azinc-mng.metrics.varonis.io
 blobs.apse2.app.varonis.io
 blobs.usw2.app.varonis.io
 azwu-prdgpu-aks01.varonis.io
@@ -194,9 +204,10 @@ azcu-prd11-apps-aks01.varonis.io
 azcu-prd06-apps-aks01.varonis.io
 azfrc-bnp01-monitoring.varonis.io
 azeu2-mng-devops-aks01.varonis.io
-azcac-mng-vm.varonis.io
 azwu3-amz01.metrics.varonis.io
+azcac-mng-vm.varonis.io
 azcu-prd11-vm.varonis.io
+azwu3-mng.metrics.varonis.io
 cac.messaging.api.varonis.io
 azfrc-prd04-vm.varonis.io
 azwu3-prd04-monitoring.varonis.io
@@ -211,6 +222,7 @@ vrns-prdgpu-italynorth.varonis.io
 prd.deployment.api.varonis.io
 azfrc-prd04-monitoring.varonis.io
 eu.messaging.api.varonis.io
+azfrc-mng.metrics.varonis.io
 api.pentest.varonis.io
 azeu-prd-apps-aks01.varonis.io
 azeu2-psg-monitoring.varonis.io
@@ -227,9 +239,11 @@ us-dc04.messaging.api.varonis.io
 azwu3-amz01-vm.varonis.io
 singapore-dc01.deployment.api.varonis.io
 azsea-prd01-vm.varonis.io
+azeu2-mng.metrics.varonis.io
 dlp-extensions.varonis.io
 us-dc06.deployment.api.varonis.io
 us-dc10.deployment.api.varonis.io
+azsea-mng.metrics.varonis.io
 azuks-mng-vm.varonis.io
 azfrc-prd04.metrics.varonis.io
 azcac-prd-apps-aks01.varonis.io

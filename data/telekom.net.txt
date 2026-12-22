@@ -41,6 +41,7 @@ cgzovoice.telekom.net
 app3482260145.trap-nonprod.ng.telekom.net
 nbg5-eo-01.svc25a.main.om2.tv.telekom.net
 keycloak.dev.pmatrem.telekom.net
+pay-transparency.telekom.net
 rabbit-preview.sdp.telekom.net
 app2075725857.trap-review.ng.telekom.net
 app1985027263.trap-review.ng.telekom.net
@@ -98,18 +99,18 @@ baz.oc.telekom.net
 elastic-system.dev.oc.telekom.net
 admin.beherodev.ng.telekom.net
 spit-prod.svhproducts.telekom.net
-www.dtit001-weu.ucc.prod.fixed.telekom.net
+fastapi.rsp.smp.telekom.net
 preprod.conferencing-cockpit.telekom.net
 test-application-20251006-1209-with-very-long-hostname.trap-review.ng.telekom.net
-fastapi.rsp.smp.telekom.net
 prometheus-istio-dev.svhproducts.telekom.net
+mtvr-jaeger.staging.oc.telekom.net
 bar.oc.telekom.net
 ne8-eo-03.xsvc21.main.om2.tv.telekom.net
 onboarding.prod.gcw.ng.telekom.net
 app3474068142.trap-nonprod.ng.telekom.net
 api.aivoicebot.telekom.net
 ods-icons.trap.ng.telekom.net
-mtvr-jaeger.staging.oc.telekom.net
+www.dtit001-weu.ucc.prod.fixed.telekom.net
 rcs-lab-provisioning.telekom.net
 paylink.staging.p5x.telekom.net
 staging.int.easydoku.telekom.net
@@ -139,6 +140,7 @@ idstudio-llm.learning-journey-dev.ng.telekom.net
 app4023786249.trap-review.ng.telekom.net
 mwc2016.telekom.net
 mgmt.sam-terminals-test.telekom.net
+logs.ops.dev-agentplatform.telekom.net
 cfocs10.msteamsvoice.telekom.net
 www.uofc001-weu.ucc.ref.fixed.telekom.net
 dealsupport-backgroundjobs-uat.m365.telekom.net
@@ -221,8 +223,8 @@ sb-assets.test.gcw.ng.telekom.net
 mchn0-eo-04.svc27.main.om2.tv.telekom.net
 flexibot.pix.telekom.net
 han3-eo-04.svc25.main.om2.tv.telekom.net
-onenumber.telekom.net
 wildcard.vibes.telekom.net
+onenumber.telekom.net
 mchn0-eo-04.svc21a.main.om2.tv.telekom.net
 app3124431803.trap.ng.telekom.net
 flyer.mwc.telekom.net
@@ -293,8 +295,8 @@ wxmc001-weu.ucc.test.mobile.telekom.net
 wildcard.qa.vibes.telekom.net
 nb.hesatodev.ids.telekom.net
 wildcard.dateimanager.telekom.net
-devicemanager-dtagprod.slnx.telekom.net
 dev-bm-bestellshop.ng.telekom.net
+devicemanager-dtagprod.slnx.telekom.net
 a4-t2.put.telekom.net
 pvg.dev.m365.telekom.net
 access-portal-stage.telekom.net
@@ -806,8 +808,8 @@ statistik.outbound-net-connector.telekom.net
 cgdtivms01.cgocvoice.telekom.net
 test-application-20251003-1140-with-very-long-hostname.trap-review.ng.telekom.net
 awstemplate.idsctest.ng.telekom.net
-ntflx-sk-preview.sdp.telekom.net
 argocd.pluto-ai-nt.halo.telekom.net
+ntflx-sk-preview.sdp.telekom.net
 config.dev.tduplex.ng.telekom.net
 tvhubs-qa-1-lb.tv.test.gcpdtt.telekom.net
 rsllng-uat.sdp.telekom.net
@@ -1658,8 +1660,8 @@ wildcard.test.cello.ng.telekom.net
 ffm1-eo-05.svc27.main.om2.tv.telekom.net
 trap.ng.telekom.net
 matvis.aigs.telekom.net
-costagent.qa.gsus.telekom.net
 development.pti25aitestalbin.trap-nonprod.ng.telekom.net
+costagent.qa.gsus.telekom.net
 svc48-sta.cdn-t0.tv.telekom.net
 files-api.tua.aivoicebot.telekom.net
 test-application-20250612-1332-with-very-long-hostname.trap-review.ng.telekom.net
@@ -1698,6 +1700,7 @@ mchn0-eo-03.svc27.main.om2.tv.telekom.net
 a-record-2.krohn.ng.telekom.net
 www.smarthome.telekom.net
 dealsupport-buyinagent-uat.m365.telekom.net
+sand.iotplatform.telekom.net
 auth.bepart.test.gcw.ng.telekom.net
 kiali.istio-system.oc.telekom.net
 icinga-repo02.intservice.smp.telekom.net
@@ -1813,6 +1816,7 @@ iotbs.io.ng.telekom.net
 tvr.staging.oc.telekom.net
 gcp.production.p5x.telekom.net
 test-app-20251002-1115.trap-review.ng.telekom.net
+sbp.dev.gsus.telekom.net
 grafana.chai-dev.ihub.telekom.net
 kss.meter.telekom.net
 loadtest-fpa.ng.telekom.net
@@ -2011,6 +2015,7 @@ app153816570.trap.ng.telekom.net
 app1946557620.trap-review.ng.telekom.net
 auth.acme.dev-agentplatform.telekom.net
 test-env-20251029-0737.test-app-with-very-long-name.trap-review.ng.telekom.net
+innovation.sand.gsus.telekom.net
 test-app-20251003-0738.trap-review.ng.telekom.net
 test-app-20251013-0810.trap-review.ng.telekom.net
 ntflx-mk.sdp.telekom.net
@@ -2922,8 +2927,8 @@ qa.gsus.telekom.net
 jupyterhub.gsus.telekom.net
 tkr-rpa-test.krohn.ng.telekom.net
 webmail.deez.aigs.telekom.net
-mobilfunkangebote.telekom.net
 lzg1-eo-04.svc21a.main.om2.tv.telekom.net
+mobilfunkangebote.telekom.net
 app1972247739.trap-review.ng.telekom.net
 app3625783895.trap-uat.ng.telekom.net
 reg-uat-aws.sdp.telekom.net
@@ -3088,6 +3093,7 @@ keycloak.pluto-ai-nt.halo.telekom.net
 ibc.telekom.net
 app2079068194.trap-review.ng.telekom.net
 test-application-20251013-1249-with-very-long-hostname.trap-review.ng.telekom.net
+sbc.dev.gsus.telekom.net
 app3549565486.trap-uat.ng.telekom.net
 review-80.telecontext.trap-nonprod.ng.telekom.net
 auth.t-ai.dev.agentplatform.telekom.net
@@ -3231,6 +3237,7 @@ ms-teams-bot-prod.ng.telekom.net
 apm.titan-ref.ng.telekom.net
 billing-vg.tua.aivoicebot.telekom.net
 meinkonto.staging.p5x.telekom.net
+perses.ops.dev-agentplatform.telekom.net
 slim.dev.m365.telekom.net
 qc-tool.telekom.net
 api.echeckdeveb.ids.telekom.net
@@ -3612,6 +3619,7 @@ cap.test.p5x.telekom.net
 tua.5g-slicing.telekom.net
 cz.magentaview.telekom.net
 caravan-dev01.b2b2x.telekom.net
+argocd.ops.dev-agentplatform.telekom.net
 levelupnextgen.prod.gcw.ng.telekom.net
 admin.qa.gsus.telekom.net
 dtit001-weu.csipg.ref.fixed.telekom.net
@@ -3638,6 +3646,7 @@ aivoicebot.telekom.net
 www.update.mdm.telekom.net
 apply.test.gcw.ng.telekom.net
 lrs-cloud-test.telekom.net
+auth.ops.dev-agentplatform.telekom.net
 tvr-pre-prod.oc.telekom.net
 harpy.qa.gsus.telekom.net
 abc-bot.telekom.net
