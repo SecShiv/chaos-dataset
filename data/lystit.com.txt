@@ -1,5 +1,3 @@
-lyst-website-pr-21531-web-cloudflare-alb-eks-website-1-26.lystit.com
-restricted-public.eks-tools-test.srv.lystit.com
 analytics-gif-pr-586-http-cloudflare-alb.eks-1-32.cztio.lystit.com
 web.dogs-public.microservices.srv.lystit.com
 shopping-cart-pr-895-staging-web-cloudflare-alb-eks-1-26.lystit.com
@@ -21,8 +19,8 @@ lyst-website-pr-23697-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
 intelb.eks-tools-1-19.srv.lystit.com
 shopping-cart-pr-930-staging-web-cloudflare-alb-eks-1-26.lystit.com
 helloworld-pr-296-web-cloudflare-alb.eks-1-32.cztio.lystit.com
-lyst-website-pr-23901-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 lyst-website-pr-23800-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
+lyst-website-pr-23901-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 lyst-connect-pr-1269-admin-cloudflare-alb-eks-1-26.lystit.com
 helloworld-web.lystit.com
 shopping-cart-pr-1550-staging-web-us-cloudflare-alb.eks-1-32.cztio.lystit.com
@@ -539,8 +537,6 @@ lyst-website-pr-23751-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 lyst-website-pr-23650-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
 codecov.lystit.com
 shopping-cart-pr-1595-staging-web-uk-cloudflare-alb.eks-1-32.cztio.lystit.com
-lyst-connect-pr-1255-admin-cloudflare-alb-eks-1-26.lystit.com
-internal.eks-ci-1-24.srv.lystit.com
 cms2-pr-196-web-cloudflare-alb.eks-1-32.cztio.lystit.com
 lyst-website-pr-23698-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
 lyst-website-pr-23763-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
@@ -800,8 +796,8 @@ meryl-pr-175-web-cloudflare-alb.eks-1-32.cztio.lystit.com
 shopping-cart-pr-854-web-cloudflare-alb-eks-1-26.lystit.com
 meryl-pr-195-web-dedupe-cloudflare-alb.eks-1-32.cztio.lystit.com
 shopping-cart-pr-1558-staging-web-us-cloudflare-alb.eks-1-32.cztio.lystit.com
-lyst-website-pr-23903-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 lyst-website-pr-23802-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
+lyst-website-pr-23903-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 braze-api-pr-649-web-public-cloudflare-alb.eks-1-32.cztio.lystit.com
 pims-pr-881-web-cloudflare-alb-eks-1-26.lystit.com
 shopping-cart-pr-1563-staging-web-us-cloudflare-alb.eks-1-32.cztio.lystit.com
@@ -958,6 +954,7 @@ lyst-website-pr-21460-web-cloudflare-alb-eks-website-1-26.lystit.com
 lyst-website-pr-23989-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 meryl-pr-186-web-dedupe-cloudflare-alb.eks-1-32.cztio.lystit.com
 shopping-cart-pr-1571-staging-web-uk-cloudflare-alb.eks-1-32.cztio.lystit.com
+disco-evals-pr-57-web-cloudflare-alb.eks-1-32.cztio.lystit.com
 lyst-website-pr-21617-web-cloudflare-alb-eks-website-1-26.lystit.com
 cms2-pr-214-web-cloudflare-alb.eks-1-32.cztio.lystit.com
 meryl.lystit.com
@@ -1084,7 +1081,8 @@ meryl-pr-197-web-dedupe-cloudflare-alb.eks-1-32.cztio.lystit.com
 lyst-website-pr-23899-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 pims-pr-888-web-cloudflare-alb-eks-1-26.lystit.com
 shopping-cart-pr-1527-staging-web-uk-cloudflare-alb.eks-1-32.cztio.lystit.com
-tracker.lystit.com
+lyst-website-pr-21531-web-cloudflare-alb-eks-website-1-26.lystit.com
+restricted-public.eks-tools-test.srv.lystit.com
 shopping-cart-pr-1602-staging-web-us-cloudflare-alb.eks-1-32.cztio.lystit.com
 meryl-pr-182-web-dedupe-cloudflare-alb.eks-1-32.cztio.lystit.com
 shopping-cart-pr-941-staging-external-api-cloudflare-alb-4106fc.lystit.com
@@ -1629,6 +1627,8 @@ lyst-website-pr-23673-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 lyst-website-pr-23772-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
 bridge.lystit.com
 shopping-cart-pr-1595-staging-web-us-cloudflare-alb.eks-1-32.cztio.lystit.com
+lyst-connect-pr-1255-admin-cloudflare-alb-eks-1-26.lystit.com
+internal.eks-ci-1-24.srv.lystit.com
 lyst-website-pr-21576-web-cloudflare-alb-eks-website-1-26.lystit.com
 catalog-pr-2608-admin-web-cloudflare-alb.eks-1-32.cztio.lystit.com
 internal.eks-1-20-b.srv.lystit.com
@@ -1979,8 +1979,8 @@ lyst-website-pr-23792-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 braze-api-pr-639-web-public-cloudflare-alb.eks-1-32.cztio.lystit.com
 shopping-cart-pr-1613-staging-web-us-cloudflare-alb.eks-1-32.cztio.lystit.com
 shopping-cart-pr-1530-staging-web-uk-cloudflare-alb.eks-1-32.cztio.lystit.com
-lyst-website-pr-23905-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 lyst-website-pr-23804-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
+lyst-website-pr-23905-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 cms2.lystit.com
 lyst-website-pr-21556-web-cloudflare-alb-eks-website-1-26.lystit.com
 shopping-cart-pr-1615-staging-web-uk-cloudflare-alb.eks-1-32.cztio.lystit.com
@@ -2174,3 +2174,4 @@ lyst-website-pr-23696-web-cloudflare-alb.eks-website-1-32.cztio.lystit.com
 lyst-website-pr-23797-web-cloudflare-alb.eks-website-1-36.cztio.lystit.com
 rickross-pr-180-web-cloudflare-alb.eks-1-32.cztio.lystit.com
 lyst-connect-pr-1244-admin-cloudflare-alb-eks-1-26.lystit.com
+tracker.lystit.com
