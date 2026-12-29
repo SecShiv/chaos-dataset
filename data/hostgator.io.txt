@@ -70,8 +70,8 @@ test-gatorllm-admin.hostgator.io
 docker-poc.hostgator.io
 n8n.hostgator.io
 test-hgapps-admin.hostgator.io
-test-mtls-gatorpay.hostgator.io
 hgapps-grafana.hostgator.io
+test-mtls-gatorpay.hostgator.io
 test-ahs.hostgator.io
 backupbilling-suporte.hostgator.io
 evolutiongo-sre.hostgator.io
@@ -107,11 +107,11 @@ test-k8s-example-app.hostgator.io
 reportgator-suporte.hostgator.io
 3007-preview.hostgator.io
 assets-gatorclaw.hostgator.io
-3011-preview.hostgator.io
+hgapps-argocd.hostgator.io
 hgapps-customers-grafana-preprod.hostgator.io
 hgapps-customers-argocd-preprod.hostgator.io
 egoi-dash.hostgator.io
-hgapps-argocd.hostgator.io
+3011-preview.hostgator.io
 test-api-builder.hostgator.io
 mtls-gatorpay.hostgator.io
 tempo.hostgator.io
@@ -124,6 +124,7 @@ chatwoot.sre.hostgator.io
 egoi.hostgator.io
 agile-admin.hostgator.io
 evocloudcrm-sre.hostgator.io
+hgapps-registry.hostgator.io
 dash-affiliates.hostgator.io
 grafana-sandbox.hostgator.io
 security-files.hostgator.io
