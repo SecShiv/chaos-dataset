@@ -22,6 +22,7 @@ hyperliquid-mainnet-k8s-dev.cbhq.net
 aleo-testnet-rosetta-k8s-dev.cbhq.net
 blast-mainnet-k8-prod.cbhq.net
 bsc-canary-geth-k8s-dev.cbhq.net
+tempo-testnet-k8s-dev.cbhq.net
 jss.cbhq.net
 ton-canary-k8s-dev.cbhq.net
 zksync-testnet-k8s-dev.cbhq.net
@@ -102,6 +103,7 @@ sui-canary-rosetta-k8s-prod.cbhq.net
 corp-cold-ckms.escrow-service.us-east-1.development.cbhq.net
 base-mainnet-archive.rosetta-api-v2.us-east-1.production.cbhq.net
 sei-canary-k8s-dev.cbhq.net
+tempo-mainnet-k8s-dev.cbhq.net
 aptos-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 robinhood-mainnet-k8s-dev.cbhq.net
 ny-cuc-1-ms.cbhq.net
@@ -233,6 +235,7 @@ test2.cbhq.net
 c3-chainstdio-tezos-alphanet-dev.cbhq.net
 node-snapshot.rosetta-e2e.us-east-1.development.cbhq.net
 polygon-canary.rosetta-api-v2.us-east-1.development.cbhq.net
+tempo-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 seievm-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 mobile-cli.cbhq.net
 ny-cuc-2.cbhq.net
@@ -299,8 +302,10 @@ worldchain-sepolia.rosetta-api-v2.us-east-1.development.cbhq.net
 admin.cbhq.net
 injective-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 celo-canary.rosetta-api-v2.us-east-1.development.cbhq.net
+tempo-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 vechain-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 blast-mainnet-rosetta-k8s-dev.cbhq.net
+tempo-testnet.rosetta-api-v2.us-east-1.development.cbhq.net
 stable-mainnet.rosetta-api-v2.us-east-1.development.cbhq.net
 near-canary.rosetta-api-v2.us-east-1.development.cbhq.net
 base-sepolia-rosetta-k8s.cbhq.net
@@ -330,6 +335,7 @@ arbitrum-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 collab-edge.ny-exp-2.cbhq.net
 vechain-mainnet-k8s-prod.cbhq.net
 arbitrum-canary-k8s-dev.cbhq.net
+tempo-mainnet-k8s-prod.cbhq.net
 base-mainnet-archive-2-k8s-prod.cbhq.net
 worldchain-mainnet.rosetta-api-v2.us-east-1.production.cbhq.net
 polygon-mainnet-k8-dev.cbhq.net
